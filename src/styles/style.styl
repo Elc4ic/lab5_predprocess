@@ -1,0 +1,209 @@
+padding_val = 0.5%
+margin_val = 0.2%
+
+body
+    font-size 0.7em
+
+h4
+    line-height 60%
+
+.menu
+  width 90%
+  border 1px solid gray
+  margin margin_val auto
+  color deepskyblue
+  padding padding_val
+  text-align right
+
+  &__logo
+    float left
+    margin margin_val
+    font-weight bold
+
+  &__item
+    display inline-block
+    margin margin_val
+    padding padding_val
+    border-radius 15%
+    text-decoration none
+    color inherit
+
+    &:hover,
+    &--selected
+      background deepskyblue
+      color white
+
+
+.gallery
+  margin 0 auto
+  width 90%
+  height 160px
+
+  &__img
+    float left
+    object-fit cover
+
+    &--large
+      height 99%
+      width 30%
+
+    &--wide
+      width 70%
+      height 33%
+
+    &--small
+      width 35%
+      height 33%
+
+
+.layout
+  margin 0 auto
+  width 80%
+
+.section
+  width 100%
+
+  &--top
+    height 20%
+
+  &--mid
+    height 30%
+    text-align center
+
+  &--bot
+    height 20%
+    text-align right
+
+
+.card
+  display inline-block
+  border-radius 20px
+  margin 1%
+  padding 1%
+
+  &--blue
+    background lightskyblue
+    width 48%
+    height 94%
+    text-align left
+
+  &--orange
+    background burlywood
+    width 22%
+    height 94%
+    text-align center
+
+  &--plain
+    background none
+    width 20%
+    text-align left
+
+  &__img
+    border-radius 20px
+    width 100%
+    height auto
+    padding 4px
+
+
+.table
+  width 90%
+  margin auto
+  text-align center
+
+  table
+    width 100%
+    border 1px solid gray
+    border-collapse collapse
+
+  th, td
+    border 1px solid gray
+    padding padding_val
+
+  th
+    background deepskyblue
+    color white
+
+  tr:nth-child(even)
+    background #f2f2f2
+
+  tr:hover
+    background #ddd
+
+
+.station
+  width 95%
+  margin 20px auto
+
+  &__content
+    display flex
+    gap 20px
+
+  &__photo
+    width 40%
+    border-radius 10px
+
+  &__text
+    width 60%
+
+
+@media (max-width: 850px)
+
+  .menu
+    text-align center
+
+    &__logo
+      float none
+      display block
+      margin 10px auto
+
+    &__item
+      display block
+      margin 10px auto
+
+  .gallery
+    height auto
+
+    &__img
+      float none
+      width 90% !important
+      height auto !important
+      margin 10px auto
+      display block
+
+  .layout
+    width 95%
+    margin auto
+
+  .section
+    display block
+    margin 20px auto
+    text-align center
+
+  .card
+    width 95%
+    display block
+    float none
+    margin 20px auto
+
+    &__img
+      width 80%
+      margin 10px auto
+
+  .table
+    width 100%
+    overflow-x auto
+
+  .station
+    width 95%
+
+    &__content
+      flex-direction column
+
+    &__photo
+      width 85%
+      margin 0 auto
+
+    &__text
+      width 90%
+      margin 0 auto
+      text-align center

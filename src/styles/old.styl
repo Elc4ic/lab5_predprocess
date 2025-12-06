@@ -1,0 +1,294 @@
+padding_val = 0.5%
+margin_val = 0.2%
+
+body
+  font-size 0.7em
+
+h4
+    line-height 60%
+  
+.top_menu
+  width 90%
+  border gray solid 1px
+  margin margin_val auto
+  color deepskyblue
+  padding padding_val
+  text-align right
+  p
+    display inline-block
+    margin margin_val
+    border-radius 15%
+  a
+    text-decoration none
+    text-align center
+    padding padding_val
+    &:hover
+    &.selected
+      color white
+      background deepskyblue
+
+.logo
+    float left
+    margin margin_val
+    font-weight bold
+
+.selected
+    color white
+    background deepskyblue
+    padding 4px
+    border-radius 6px
+
+.images
+    margin 0 auto
+    width 90%
+    height 160px
+
+.i1
+    height 99%
+    width 30%
+    float left
+    object-fit cover
+
+.h100
+    height 100%
+
+.i2
+    width 70%
+    height 33%
+    float left
+    object-fit fill
+
+.i3
+    width 35%
+    height 33%
+    float left
+    object-fit fill
+
+.container
+    margin 0 auto
+    width 80%
+
+.top-row
+    height 20%
+
+.bot-row
+    height 20%
+    text-align end
+
+.mid-row
+    height 30%
+    text-align center
+
+.blue-card
+    text-align left
+    display inline-block
+    margin 1%
+    padding 1%
+    width 48%
+    height 94%
+    border-radius 20px
+    background-color lightskyblue
+
+    *
+        display inline-block
+
+    img
+        border-radius 20px
+        width 30%
+        height 94px
+        padding 4px
+
+    h4
+        float left
+        text-align center
+        width 20%
+
+    div
+        width 40%
+
+.orange-card
+    display inline-block
+    text-align center
+    border-radius 20px
+    background-color burlywood
+    width 22%
+    height 94%
+    padding 2%
+
+    img
+        border-radius 20px
+        width 100%
+        height 60px
+        object-fit fill
+
+.nocolor-card
+    padding 2%
+    display inline-block
+    width 20%
+    text-align left
+
+[type="button"]
+    background deepskyblue
+    color white
+    border-radius 4px
+    float left
+    font-size 0.5em
+
+.l
+    float left
+
+.r
+    float right
+
+p
+    word-wrap break-word
+
+[type="button"]
+  background deepskyblue
+  color white
+
+[type="button"]:hover
+  background blue
+
+
+.table_info
+  display table
+  margin margin_val auto
+  width 90%
+  border-collapse collapse
+  text-align center
+
+  table
+    width 100%
+    border 1px solid gray
+    margin margin_val auto
+
+  th, td
+    border 1px solid gray
+    padding padding_val
+    text-align center
+
+  th
+    background-color deepskyblue
+    color white
+
+  tr:nth-child(even)
+    background-color #f2f2f2
+
+  tr:hover
+    background-color #ddd
+
+@media (max-width: 850px)
+
+    .header
+        width 95%
+        text-align center
+        padding 10px
+
+        p
+            display block
+            margin 10px auto
+            float none
+
+        .logo
+            float none
+            display block
+            margin 10px auto
+
+
+    .container
+        width 95%
+        margin 0 auto
+        clear both
+        display block
+
+    .top-row,
+    .mid-row,
+    .bot-row
+        clear both
+        display block
+        width 100%
+        margin 20px auto
+        text-align center
+
+    .blue-card
+        width 95%
+        display block
+        float none
+        clear both
+        margin 20px auto
+        text-align center
+        height auto
+
+        img
+            width 80%
+            height auto
+            float none
+            margin 0 auto
+
+        h4
+            text-align center
+            float none
+            width 100%
+
+        div
+            width 90%
+            margin 10px auto
+
+    .orange-card
+        width 95%
+        display block
+        float none
+        clear both
+        margin 20px auto
+        text-align center
+
+        img
+            width 80%
+            height auto
+            float none
+            margin 0 auto
+
+    .nocolor-card
+        width 95%
+        display block
+        float none
+        clear both
+        margin 20px auto
+        text-align center
+
+    .table_info
+        width 100%
+        margin 20px auto
+        overflow-x auto
+        clear both
+
+        table
+            width 600px
+            font-size .9em
+
+    details
+        width 95%
+        margin 20px auto
+        clear both
+
+    .station
+        width 95%
+        margin 20px auto
+        clear both
+
+        .station-content
+            display flex
+            flex-direction column
+            gap 20px
+            width 100%
+            clear both
+
+        .station-photo
+            width 85%
+            margin 0 auto
+
+        .station-text
+            width 90%
+            margin 0 auto
+            text-align center

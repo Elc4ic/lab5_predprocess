@@ -1,0 +1,12 @@
+extends main
+
+block nav
+    +createMenu(dictMenu, "Главная")
+
+block content
+    +createImages(listImages)
+
+    .container
+        +createTopRow(topArticles)
+        +createMidRow(midArticles)
+        +createBotRow(botArticles)

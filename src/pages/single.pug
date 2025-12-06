@@ -1,0 +1,16 @@
+extends main
+
+block nav
+   +createMenu(dictMenu, stationsData[0].name)
+
+block content
+    .station
+        h2.station-title= stationsData[0].name
+        .station-content
+            img.station-photo(src=require("../images/" + listImages[0]))
+            .station-text
+                p #{stationsData[0].name} — одна из крупнейших электростанций мира.
+                p Тип: #{stationsData[0].type}.
+                p Страна: #{stationsData[0].country}.
+                p Мощность: #{stationsData[0].power} МВт.
+                p Год ввода в эксплуатацию: #{stationsData[0].year}.

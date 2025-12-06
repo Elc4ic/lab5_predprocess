@@ -1,0 +1,129 @@
+mixin createMenu(menu, active)
+    .top_menu
+        h3.logo #{logo}
+        each value, key in menu
+            if active == key
+                a.selected(href= value)= key
+            else
+                a(href= value)= key
+
+mixin createImages(list)
+    .images
+        img.i1(src=require("../images/" + list[0]))
+        .h100
+            each img, i in list
+                if i != 0
+                    if i == 1
+                        img.i2(src=require("../images/" + img))
+                    else
+                        img.i3(src=require("../images/" + img))
+
+mixin createTopRow(list)
+    .top-row
+        each item in list
+            if item.type == 'nocolor'
+                .nocolor-card.l
+                    h4 #{item.header}
+                    p #{item.text}
+                    a.r(href="#") Подробнее»
+            else if item.type == 'blue'
+                .blue-card
+                    img.l(src=require("../images/" + item.image))
+                    h4 #{item.header}
+                    div
+                        p #{item.text}
+                        input(onclick="location.href ='http://localhost:9000/single.html" type="button" value="Подробнее")
+
+mixin createMidRow(list)
+    .mid-row
+        - var k = 0
+        each item in list
+            - k += 1
+            if k == 1
+                .orange-card.l 
+                        img(src=require("../images/" + item.image))
+                        h4 #{item.header}
+                        p #{item.text}
+                        input(type="button" value="Подробнее")
+            if k == 2
+                .orange-card
+                    img(src=require("../images/" + item.image))
+                    h4 #{item.header}
+                    p #{item.text}
+                    input(type="button" value="Подробнее")            
+            if k == 3
+                .orange-card.r 
+                        img(src=require("../images/" + item.image))
+                        h4 #{item.header}
+                        p #{item.text}
+                        input(type="button" value="Подробнее")
+            
+
+mixin createBotRow(list)
+    .bot-row
+        each item in list
+            if item.type == 'blue'
+                .blue-card
+                    h4 #{item.header}
+                    div
+                        p #{item.text}
+                        input(type="button" value="Подробнее")
+                    img.r(src=require("../images/" + item.image))
+            else if item.type == 'nocolor'
+                .nocolor-card.r
+                    h4 #{item.header}
+                    p #{item.text}
+                    a.r(href="#") Подробнее»
+
+mixin createTable(header,data)
+    .table_info
+        table
+            tr
+                each head in header
+                    th #{head}
+            each item in data
+                tr
+                    each field in item
+                        td #{field}
+                    
+
+mixin createForm(name, id)
+    form
+        | #{name}
+        label
+            input(id=id type="text")
+
+mixin createFormFromTo(name, id1, id2)
+    form
+        | #{name}
+        label
+            | от
+            input(id=id1 type="number")
+        label
+            | до
+            input(id=id2 type="number")
+
+mixin createSort(name, id)
+    | #{name}
+    label
+        select
+            option(value="0") Нет
+            option(value="1") Название
+            option(value="2") Страна
+            option(value="3") Тип
+            option(value="4") Мощность
+            option(value="5") Год
+        input(id=id type="checkbox" value="1")
+        | по убыванию?
+        br
+
+mixin graphResult(list)
+    b Результат
+        form
+            p
+                each item in list
+                    label
+                        input(id=item.id type="checkbox" value="1")
+                    | #{item.name}
+                    br
+        input#build(type="button" value="Построить")

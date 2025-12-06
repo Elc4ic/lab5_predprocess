@@ -1,0 +1,50 @@
+extends main
+
+block nav
+    +createMenu(dictMenu, "Станции")
+
+block content
+    .table_info
+
+    details
+        summary График
+        b Значение по оси X
+        form
+            p
+                label
+                    input#country(type="radio" value="1")
+                | Страна
+                br
+                label
+                    input#year(type="radio" value="2")
+                | Год постройки
+
+        +graphResult(rateList)
+
+    br
+
+    details
+        summary Фильтр
+
+        +createForm("Название:", "name")
+        +createForm("Страна:", "country_filter")
+        +createForm("Тип:", "type_filter")
+        +createFormFromTo("Мощность:", "power_from", "power_to")
+        +createFormFromTo("Год постройки:", "year_from", "year_to")
+
+        input#build_filter(type="button" value="Найти")
+
+    br
+
+    details
+        summary Сортировка
+
+        +createSort("Первый уровень:", "sort_1")
+        +createSort("Второй уровень:", "sort_2")
+        +createSort("Третий уровень:", "sort_3")
+
+        input#build_sort(type="button" value="Сортировать")
+
+    br
+
+    +createTable(headerData,stationsData)

@@ -1,0 +1,142 @@
+block data
+- var logo = 'Электростанции мира - мощь человечества'
+
+-   
+    var dictMenu = {
+        'Главная': 'index.html',
+        'Станции': 'table.html',
+        'Страны': "#",
+        'История': "#"
+    }
+
+-
+    var listImages = [
+        'Dangjin_TPS.jpg',
+        'FuttsuPowerStation.jpg',
+        'Leningrad_NPP.jpg',
+        'Shin_Wolsong.jpg',
+        'Tarbela_Dam.png',
+        'Three_Gorges_Dam.jpg'
+    ]
+
+-
+    var topArticles = [
+        {
+            header: 'Атомная энергетика',
+            text: 'Принцип добычи энергии основан на ядерном делении: ядерное топливо подвергается делению из-за нейтронов.',
+            type: 'nocolor',
+            image: null
+        },
+        {
+            header: 'Три ущелья',
+            text: 'Гравитационная плотинная ГЭС на реке Янцзы. Самая мощная электростанция в мире (22,5 ГВт).',
+            type: 'blue',
+            image: 'Three_Gorges_Dam.jpg'
+        }
+    ]
+
+-
+    var midArticles = [
+        {
+            header: 'Электростанция Дангджин',
+            text: 'Крупная угольная электростанция в Южной Корее, третья по мощности в мире среди угольных.',
+            type: 'orange',
+            image: 'Dangjin_TPS.jpg'
+        },
+        {
+            header: 'FuttsuPowerStation',
+            text: 'Одна из самых эффективных газовых электростанций Японии, расположена в префектуре Тиба.',
+            type: 'orange',
+            image: 'FuttsuPowerStation.jpg'
+        },
+        {
+            header: 'Ленинградская АЭС',
+            text: 'Крупная атомная электростанция в Сосновом Бору, работающая на берегу Финского залива.',
+            type: 'orange',
+            image: 'Leningrad_NPP.jpg'
+        }
+    ]
+
+-
+    var botArticles = [
+        {
+            header: 'Дамба Тарбела',
+            text: 'Крупнейшая ГЭС Пакистана, расположена на реке Инд.',
+            type: 'blue',
+            image: 'Tarbela_Dam.png'
+        },
+        {
+            header: 'Солнечная энергетика',
+            text: 'Широко применяется в спутниках, марсоходах, МКС и наземных станциях.',
+            type: 'nocolor',
+            image: null
+        }
+    ]
+
+-
+    var rateList = [
+        { name: "Мощность (макс.)", id: "max_power" },
+        { name: "Мощность (мин.)", id: "min_power" },
+        { name: "Мощность (сред.)", id: "avg_power" }
+    ]
+
+-
+    var headerData = [
+            "Название",
+            "Страна",
+            "Тип ЭС",
+            "Мощность",
+            "Год ввода",
+            "Тип энергии"
+    ]
+
+-
+   var stationsData = [
+        { name: "Three Gorges Dam", country: "Китай", type: "ГЭС", power: 22500, year: 2012, energy: "Возобновляемый" },
+        { name: "Baihetan Dam", country: "Китай", type: "ГЭС", power: 16000, year: 2022, energy: "Возобновляемый" },
+        { name: "Itaipu Dam", country: "Бразилия/Парагвай", type: "ГЭС", power: 14000, year: 1991, energy: "Возобновляемый" },
+        { name: "Xiluodu", country: "Китай", type: "ГЭС", power: 13860, year: 2014, energy: "Возобновляемый" },
+        { name: "Belo Monte", country: "Бразилия", type: "ГЭС", power: 11233, year: 2019, energy: "Возобновляемый" },
+        { name: "Guri (Simón Bolívar)", country: "Венесуэла", type: "ГЭС", power: 10235, year: 1986, energy: "Возобновляемый" },
+        { name: "Wudongde", country: "Китай", type: "ГЭС", power: 10200, year: 2021, energy: "Возобновляемый" },
+        { name: "Tucuruí", country: "Бразилия", type: "ГЭС", power: 8370, year: 2007, energy: "Возобновляемый" },
+        { name: "Jebel Ali Power Station", country: "ОАЭ", type: "Газовая", power: 8695, year: 1990, energy: "Невозобновляемый" },
+        { name: "Kashiwazaki–Kariwa", country: "Япония", type: "АЭС", power: 7965, year: 1997, energy: "Невозобновляемый" },
+        { name: "Grand Coulee Dam", country: "США", type: "ГЭС", power: 6809, year: 1974, energy: "Возобновляемый" },
+        { name: "Bruce NGS", country: "Канада", type: "АЭС", power: 6430, year: 1987, energy: "Невозобновляемый" },
+        { name: "Sayano–Shushenskaya", country: "Россия", type: "ГЭС", power: 6400, year: 1985, energy: "Возобновляемый" },
+        { name: "Longtan Dam", country: "Китай", type: "ГЭС", power: 6426, year: 2009, energy: "Возобновляемый" },
+        { name: "Xiangjiaba", country: "Китай", type: "ГЭС", power: 6448, year: 2014, energy: "Возобновляемый" },
+        { name: "Tarbela Dam", country: "Пакистан", type: "ГЭС", power: 4888, year: 2018, energy: "Возобновляемый" },
+        { name: "Xiangan NPP", country: "Китай", type: "АЭС", power: 6000, year: 2023, energy: "Невозобновляемый" },
+        { name: "Taichung Power Plant", country: "Тайвань", type: "ТЭС", power: 5500, year: 1990, energy: "Невозобновляемый" },
+        { name: "Zaporizhzhia NPP", country: "Украина", type: "АЭС", power: 5700, year: 1995, energy: "Невозобновляемый" },
+        { name: "Bełchatów", country: "Польша", type: "ТЭС", power: 5102, year: 1989, energy: "Невозобновляемый" },
+        { name: "Dangjin TPS", country: "Южная Корея", type: "ТЭС", power: 6040, year: 2000, energy: "Невозобновляемый" },
+        { name: "Futtsu Power Station", country: "Япония", type: "Газовая", power: 5080, year: 2010, energy: "Невозобновляемый" },
+        { name: "Navajo Generating Station", country: "США", type: "ТЭС", power: 2250, year: 1974, energy: "Невозобновляемый" },
+        { name: "Kori NPP", country: "Южная Корея", type: "АЭС", power: 7489, year: 2016, energy: "Невозобновляемый" },
+        { name: "Shin Kori", country: "Южная Корея", type: "АЭС", power: 7200, year: 2024, energy: "Невозобновляемый" },
+        { name: "Palo Verde NPP", country: "США", type: "АЭС", power: 3937, year: 1988, energy: "Невозобновляемый" },
+        { name: "Hanbit NPP", country: "Южная Корея", type: "АЭС", power: 5899, year: 2002, energy: "Невозобновляемый" },
+        { name: "Qinshan NPP", country: "Китай", type: "АЭС", power: 4548, year: 2011, energy: "Невозобновляемый" },
+        { name: "Sanmen NPP", country: "Китай", type: "АЭС", power: 2500, year: 2018, energy: "Невозобновляемый" },
+        { name: "Hinkley Point C", country: "Великобритания", type: "АЭС", power: 3200, year: 2027, energy: "Невозобновляемый" },
+        { name: "Huanglongtan", country: "Китай", type: "ГЭС", power: 4200, year: 2017, energy: "Возобновляемый" },
+        { name: "Xiaowan Dam", country: "Китай", type: "ГЭС", power: 4200, year: 2010, energy: "Возобновляемый" },
+        { name: "Nuozhadu", country: "Китай", type: "ГЭС", power: 5850, year: 2014, energy: "Возобновляемый" },
+        { name: "Churchill Falls", country: "Канада", type: "ГЭС", power: 5428, year: 1971, energy: "Возобновляемый" },
+        { name: "Robert-Bourassa", country: "Канада", type: "ГЭС", power: 5616, year: 1981, energy: "Возобновляемый" },
+        { name: "La Grande-2A", country: "Канада", type: "ГЭС", power: 5316, year: 1992, energy: "Возобновляемый" },
+        { name: "Shin Wolsong", country: "Южная Корея", type: "АЭС", power: 2770, year: 2015, energy: "Невозобновляемый" },
+        { name: "Yangjiang NPP", country: "Китай", type: "АЭС", power: 6000, year: 2019, energy: "Невозобновляемый" },
+        { name: "Tihange NPP", country: "Бельгия", type: "АЭС", power: 2985, year: 1985, energy: "Невозобновляемый" },
+        { name: "Diablo Canyon", country: "США", type: "АЭС", power: 2240, year: 1985, energy: "Невозобновляемый" },
+        { name: "Olkiluoto", country: "Финляндия", type: "АЭС", power: 3340, year: 2022, energy: "Невозобновляемемый" },
+        { name: "Cattenom", country: "Франция", type: "АЭС", power: 5200, year: 1991, energy: "Невозобновляемый" },
+        { name: "Gravelines", country: "Франция", type: "АЭС", power: 5460, year: 1985, energy: "Невозобновляемый" },
+        { name: "Isar NPP", country: "Германия", type: "АЭС", power: 1485, year: 1979, energy: "Невозобновляемый" },
+        { name: "Leningrad NPP", country: "Россия", type: "АЭС", power: 4200, year: 2020, energy: "Невозобновляемый" },
+        { name: "Balakovo NPP", country: "Россия", type: "АЭС", power: 4000, year: 1993, energy: "Невозобновляемый" },
+        { name: "Kudankulam NPP", country: "Индия", type: "АЭС", power: 4000, year: 2023, energy: "Невозобновляемый" }
+    ]
